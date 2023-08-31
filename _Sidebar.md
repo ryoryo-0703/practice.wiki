@@ -1,4 +1,4 @@
 add a custom slider  
 ってやつ
 
-常に表示される
+常に表示されるみたい
